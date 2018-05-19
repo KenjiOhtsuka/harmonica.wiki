@@ -15,4 +15,4 @@ This wiki will contain the following pages.
 * Closest Issues
 * Contributing
 
-Gradle Plugin Page: https://plugins.gradle.org/plugin/com.improve_future.harmonica
+<a href="https://plugins.gradle.org/plugin/com.improve_future.harmonica" target="_blank">Gradle Plugin Page</a>
