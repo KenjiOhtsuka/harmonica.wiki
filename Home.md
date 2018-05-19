@@ -13,6 +13,6 @@ This wiki will contain the following pages.
 * [Harmonica Usage - Migration with Kotlin Script](Harmonica-Usage)
 * Jarmonica Usage - Migration as Kotlin Application
 * Closest Issues
-* Contributing
+* [Contributing](Contributing)
 
 <a href="https://plugins.gradle.org/plugin/com.improve_future.harmonica" target="_blank">Gradle Plugin Page</a>
