@@ -1,4 +1,4 @@
-* [Home]()
+* [Home]("")
 * Usage
     * Harmonica Usage
     * Jarmonica Usage
