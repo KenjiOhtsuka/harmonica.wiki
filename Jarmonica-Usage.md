@@ -1,0 +1,159 @@
+Harmonica, migration with Kotlin Script.
+
+## build.gradle
+
+You have to add the following jar to buildscript classpath
+
+* kotlin-script-util
+* jdbc
+* harmonica
+* Exposed
+* reflection
+
+This tool can be retrieved from jitpack.io, so please add the repository, and dependency and apply plugin..
+
+Example, using PostgreSQL
+
+```
+buildscript {
+    repositories {
+        ...
+        maven { url 'https://jitpack.io' }
+    }
+    dependencies {
+        classpath group: 'org.jetbrains.kotlin', name: 'kotlin-script-util', version: '1.2.41'
+        classpath files('/lib/postgresql-42.2.2.jar')
+        classpath 'com.github.KenjiOhtsuka:harmonica:0.1.1'
+    }
+}
+
+apply plugin: 'harmonica'
+
+repositories {
+    ...
+    maven { url 'https://jitpack.io' }
+}
+dependencies {
+    // this section is for IDE helping, such as Intellij IDEA
+    compile files('/lib/postgresql-42.2.2.jar')
+    compile 'com.github.KenjiOhtsuka:harmonica:0.1.1'
+}
+```
+
+## Create Config File
+
+Harmonica needs the following file structure
+
+```
+`- src
+  `- main
+    `- kotlin
+      `- db
+        |- config
+        | |- Default.kt <- default configuration file
+        | `- Custom.kt <- you can create own configuration file
+        `- migration
+```
+
+As default, `db` package must be contain config and migration package,
+but you can change it in `build.gradle` as follows.
+
+```
+extensions.extraProperties["migrationPackage"] =
+        "com.example.db"
+```
+
+In this case, config files must be in package `com.example.db.config`,
+and migration files must be in `com.example.db.migration`.
+
+### Default.kt
+
+This file must includes database configuration as below.
+
+```
+import com.improve_future.harmonica.core.DbConfig
+import com.improve_future.harmonica.core.Dbms
+
+object Default : DbConfig({
+    dbms = Dbms.PostgreSQL
+    dbName = "harmonica_test"
+    host = "127.0.0.1"
+    user = "developer"
+    password = "developer"
+})
+```
+
+If you create another database configuration file, you can use multi databases.
+
+## Create Migration file
+
+Execute `jarmonicaCreate` task.
+
+```
+./gradlew jarmonicaCreate
+```
+
+Then, migration file will be created.
+
+### Sample Migration
+
+```
+import com.improve_future.harmonica.core.AbstractMigration
+
+object : AbstractMigration() {
+    override fun up() {
+        createTable("sample_table") {
+            integer("column_1")
+            varchar("column_2")
+            bool("column_3")
+        }
+    }
+
+    override fun down() {
+        dropTable("sample_table")
+    }
+}
+```
+
+After editing the migration file, you can migrate with command `./gradlew jarmonicaUp`.
+Migration file must be object declaration inheriting `AbstractMigration`.
+
+[Exposed](https://github.com/JetBrains/Exposed) can be used, too.
+
+```
+import org.jetbrains.exposed.sql.SchemaUtils.drop
+import org.jetbrains.exposed.sql.SchemaUtils.create
+import org.jetbrains.exposed.sql.Table
+
+object Cities : Table() {
+    val id = integer("id").autoIncrement().primaryKey() // Column<Int>
+}
+
+object : AbstractMigration() {
+    override fun up() {
+        create(Cities)
+    }
+
+    override fun down() {
+        drop(Cities)
+    }
+}
+
+```
+
+## Command
+
+* `jarmonicaUp`: migrate
+    * `./gradlew jarmonicaUp`: migrate
+    * `./gradlew jarmonicaUp -Penv=Develop`: migrate using the configuration object, `Develop` instead of `Default`
+* `jarmonicaDown`: migrate down
+    * `./gradlew jarmonicaDown`: migrate down
+    * `./gradlew jarmonicaDown -Penv=Develop`: migrate down using the configuration object, `Develop` instead of `Default`
+* `jarmonicaCreate`: create migration file
+    * `./gradlew jarmonicaCreate`: create migration file `Migration_XXXXXXXXX`
+    * `./gradlew jarmonicaCreate -PmigrationName=Abcdefg`: create migration file `Abcdefg_XXXXXXXX`
+
+## Caution
+
+Sometimes, it says "The connection has already been closed" and the migrations fail.
+Then, execute `gradlew --stop` to clear dead connections.
