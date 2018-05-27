@@ -1,4 +1,4 @@
-Harmonica, migration with Kotlin Script.
+Jarmonica, migration with compiled Kotlin classes.
 
 ## build.gradle
 
