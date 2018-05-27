@@ -12,7 +12,7 @@ This wiki will contain the following pages.
 
 * Usage
     * [Harmonica - Migration with Kotlin Script](Harmonica-Usage)
-    * Jarmonica - Migration as Kotlin Application
+    * [Jarmonica - Migration as Kotlin Application](Jarmonica-Usage)
 * Closest Issues
 * [Contributing](Contributing)
 
