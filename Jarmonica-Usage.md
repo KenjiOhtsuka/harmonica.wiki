@@ -93,7 +93,16 @@ Execute `jarmonicaCreate` task.
 ./gradlew jarmonicaCreate
 ```
 
-Then, migration file will be created.
+Then, migration file will be created. The file name will be like `M20180624011127704_Migration.kt`.
+
+You can pass the migration name as Gradle property value.
+
+```
+./gradlew jarmonicaCreate -PmigrationName=HelloWorld
+```
+
+In this case, the migration file will be like `M20180624011127704_HolloWorld.kt`.
+
 
 ### Sample Migration
 
