@@ -7,10 +7,9 @@ You have to add the following jar to buildscript classpath
 * kotlin-script-util
 * jdbc
 * harmonica
-* Exposed
 * reflection
 
-This tool can be retrieved from jitpack.io, so please add the repository, and dependency and apply plugin..
+This tool can be retrieved from [jitpack.io](https://jitpack.io/#KenjiOhtsuka/harmonica), so please add the repository, and dependency and apply plugin..
 
 Example, using PostgreSQL
 
