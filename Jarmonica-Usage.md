@@ -40,6 +40,8 @@ dependencies {
 }
 ```
 
+For other tool such as maven, sbt, etc, look at [JitPack Page](https://jitpack.io/#KenjiOhtsuka/harmonica).
+
 ## Create Config File
 
 Harmonica needs the following file structure
