@@ -9,7 +9,7 @@ You have to add the following jar to buildscript classpath
 * harmonica
 * reflection
 
-This tool can be retrieved from jitpack.io, so please add the repository, and dependency and apply plugin..
+This tool can be retrieved from [jitpack.io](https://jitpack.io/#KenjiOhtsuka/harmonica), so please add the repository, and dependency and apply plugin.
 
 Example, using PostgreSQL
 
@@ -38,6 +38,9 @@ dependencies {
     compile 'com.github.KenjiOhtsuka:harmonica:0.1.1'
 }
 ```
+
+For other tool such as maven, sbt, etc, look at [JitPack Page](https://jitpack.io/#KenjiOhtsuka/harmonica).
+
 ## Create Config File
 
 Harmonica needs the following file structure
