@@ -1,4 +1,4 @@
-Welcome to the harmonica wiki! (Still under construction)
+Welcome to the harmonica wiki!
 
 [![](https://jitpack.io/v/KenjiOhtsuka/harmonica.svg)](https://jitpack.io/#KenjiOhtsuka/harmonica) [![Twitter Follow](https://img.shields.io/twitter/follow/escamilloIII.svg?style=social)](https://twitter.com/escamilloIII)
 
