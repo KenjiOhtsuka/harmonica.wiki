@@ -26,7 +26,7 @@ buildscript {
     }
 }
 
-apply plugin: 'harmonica'
+apply plugin: 'jarmonica'
 
 repositories {
     ...
