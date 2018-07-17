@@ -16,4 +16,7 @@ This wiki will contain the following pages.
 * Closest Issues
 * [Contributing](Contributing)
 
-<a href="https://plugins.gradle.org/plugin/com.improve_future.harmonica" target="_blank">Gradle Plugin Page</a>
+## External Page
+
+* [The Life: Kotlin Database Migration - Harmonica](https://improve-future.com/en/kotlin-database-migration-harmonica.html)
+* <a href="https://plugins.gradle.org/plugin/com.improve_future.harmonica" target="_blank">Gradle Plugin Page</a>
