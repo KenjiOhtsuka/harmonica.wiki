@@ -35,7 +35,7 @@ repositories {
 dependencies {
     // this section is for IDE helping, such as Intellij IDEA
     compile files('/lib/postgresql-42.2.2.jar')
-    compile 'com.github.KenjiOhtsuka:harmonica:1.0.13'
+    compile 'com.github.KenjiOhtsuka:harmonica:1.1.1'
 }
 ```
 
