@@ -22,7 +22,7 @@ buildscript {
     dependencies {
         classpath group: 'org.jetbrains.kotlin', name: 'kotlin-script-util', version: '1.2.41'
         classpath files('/lib/postgresql-42.2.2.jar')
-        classpath 'com.github.KenjiOhtsuka:harmonica:1.0.13'
+        classpath 'com.github.KenjiOhtsuka:harmonica:1.1.1'
     }
 }
 
