@@ -1,6 +1,6 @@
 Welcome to the harmonica wiki!
 
-[![](https://jitpack.io/v/KenjiOhtsuka/harmonica.svg)](https://jitpack.io/#KenjiOhtsuka/harmonica) [![Twitter Follow](https://img.shields.io/twitter/follow/escamilloIII.svg?style=social)](https://twitter.com/escamilloIII)
+[![](https://jitpack.io/v/KenjiOhtsuka/harmonica.svg)](https://jitpack.io/#KenjiOhtsuka/harmonica) [![Twitter Follow](https://img.shields.io/twitter/follow/_kjot.svg?style=social)](https://twitter.com/_kjot)
 
 Harmonica is Kotlin database migration library written in Kotlin using [Exposed](https://github.com/JetBrains/Exposed).
 Harmonica provides migration in two way.
