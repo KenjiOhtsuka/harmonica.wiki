@@ -20,9 +20,9 @@ buildscript {
         maven { url 'https://jitpack.io' }
     }
     dependencies {
-        classpath group: 'org.jetbrains.kotlin', name: 'kotlin-script-util', version: '1.2.41'
+        classpath group: 'org.jetbrains.kotlin', name: 'kotlin-script-util', version: '1.3.20'
         classpath files('/lib/postgresql-42.2.2.jar')
-        classpath 'com.github.KenjiOhtsuka:harmonica:1.1.5'
+        classpath 'com.github.KenjiOhtsuka:harmonica:1.1.15'
     }
 }
 
@@ -35,7 +35,7 @@ repositories {
 dependencies {
     // this section is for IDE helping, such as Intellij IDEA
     compile files('/lib/postgresql-42.2.2.jar')
-    compile 'com.github.KenjiOhtsuka:harmonica:1.1.0'
+    compile 'com.github.KenjiOhtsuka:harmonica:1.1.15'
 }
 ```
 
