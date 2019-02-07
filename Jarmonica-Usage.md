@@ -34,8 +34,8 @@ repositories {
 }
 dependencies {
     // this section is for IDE helping, such as Intellij IDEA
-    compile files('/lib/postgresql-42.2.2.jar')
-    compile 'com.improve_future:harmonica:1.1.16'
+    implementation files('/lib/postgresql-42.2.2.jar')
+    implementation 'com.improve_future:harmonica:1.1.16'
 }
 ```
 
