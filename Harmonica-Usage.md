@@ -17,12 +17,12 @@ Example, using PostgreSQL
 buildscript {
     repositories {
         ...
-        maven { url 'https://jitpack.io' }
+        jcenter()
     }
     dependencies {
         classpath group: 'org.jetbrains.kotlin', name: 'kotlin-script-util', version: '1.2.41'
         classpath files('/lib/postgresql-42.2.2.jar')
-        classpath 'com.github.KenjiOhtsuka:harmonica:1.0.13'
+        classpath 'com.improve_future:harmonica:1.1.16'
     }
 }
 
@@ -30,12 +30,12 @@ apply plugin: 'harmonica'
 
 repositories {
     ...
-    maven { url 'https://jitpack.io' }
+    jcenter()
 }
 dependencies {
     // this section is for IDE helping, such as Intellij IDEA
-    compile files('/lib/postgresql-42.2.2.jar')
-    compile 'com.github.KenjiOhtsuka:harmonica:1.1.1'
+    implementation files('/lib/postgresql-42.2.2.jar')
+    implementation 'com.improve_future:harmonica:1.1.16'
 }
 ```
 
