@@ -144,7 +144,7 @@ object Cities : Table() {
     val id = integer("id").autoIncrement().primaryKey() // Column<Int>
 }
 
-object : AbstractMigration() {
+class M20180624011127704_HolloWorld : AbstractMigration() {
     override fun up() {
         create(Cities)
     }
