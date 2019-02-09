@@ -22,8 +22,7 @@ buildscript {
     }
     dependencies {
         classpath group: 'org.jetbrains.kotlin', name: 'kotlin-script-util', version: '1.3.20'
-        classpath files('/lib/postgresql-42.2.2.jar')
-        classpath 'com.improve_future:harmonica:1.1.16'
+        classpath 'com.improve_future:harmonica:1.1.17'
     }
 }
 
@@ -35,8 +34,9 @@ repositories {
 }
 dependencies {
     // this section is for IDE helping, such as Intellij IDEA
-    implementation files('/lib/postgresql-42.2.2.jar')
-    implementation 'com.improve_future:harmonica:1.1.16'
+    implementation "org.jetbrains.kotlin:kotlin-stdlib-jdk8"
+    runtimeOnly 'org.postgresql:postgresql:42.2.5'
+    implementation 'com.improve_future:harmonica:1.1.17'
     implementation group: 'org.reflections', name: 'reflections', version: '0.9.11'
 }
 ```
