@@ -36,6 +36,7 @@ dependencies {
     // this section is for IDE helping, such as Intellij IDEA
     implementation files('/lib/postgresql-42.2.2.jar')
     implementation 'com.improve_future:harmonica:1.1.16'
+    implementation group: 'org.reflections', name: 'reflections', version: '0.9.11'
 }
 ```
 
