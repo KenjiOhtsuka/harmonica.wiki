@@ -10,7 +10,7 @@ You have to add the following jar to buildscript classpath
 * harmonica
 * reflection
 
-This tool can be retrieved from [jitpack.io](https://jitpack.io/#KenjiOhtsuka/harmonica) and JCenter, whichever is OK. So please add the repository, and dependency and apply plugin..
+This tool can be retrieved from JCenter. So please add the repository, and dependency and apply plugin.
 
 Example, using PostgreSQL
 
