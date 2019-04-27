@@ -168,6 +168,8 @@ class M20180624011127704_HolloWorld : AbstractMigration() {
 * `jarmonicaCreate`: create migration file
     * `./gradlew jarmonicaCreate`: create migration file `Migration_XXXXXXXXX`
     * `./gradlew jarmonicaCreate -PmigrationName=Abcdefg`: create migration file `Abcdefg_XXXXXXXX`
+* `jarmonicaVersion`: print current migration version
+    * `./gradlew jarmonicaVersion`: print current migration version
 
 ## Caution
 
