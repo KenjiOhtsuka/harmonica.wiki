@@ -13,6 +13,7 @@ This wiki will contain the following pages.
 * Usage
     * [Jarmonica - Migration as Kotlin Application](Jarmonica-Usage) (Recommended)
     * [Harmonica - Migration with Kotlin Script](Harmonica-Usage)
+    * [Configuration](Configuration)
 * Closest Issues
 * [Contributing](Contributing)
 
