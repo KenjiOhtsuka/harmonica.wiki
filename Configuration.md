@@ -1,0 +1,1 @@
+tableNamePluralization
