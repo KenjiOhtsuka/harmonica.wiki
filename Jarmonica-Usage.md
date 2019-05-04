@@ -160,11 +160,17 @@ class M20180624011127704_HolloWorld : AbstractMigration() {
 ## Command
 
 * `jarmonicaUp`: migrate
-    * `./gradlew jarmonicaUp`: migrate
+    * `./gradlew jarmonicaUp`: migrate up all the migrations
+    * `./gradlew jarmonicaUp -Pstep=N`: migrate up _N_ migrations
     * `./gradlew jarmonicaUp -Penv=Develop`: migrate using the configuration object, `Develop` instead of `Default`
+    * `./gradlew jarmonicaUp -Psql`: show SQL (from 1.1.21)
+    * `./gradlew jarmonicaUp -Psql=review`: only show SQL, doesn't migrate actually (from 1.1.21)
 * `jarmonicaDown`: migrate down
-    * `./gradlew jarmonicaDown`: migrate down
+    * `./gradlew jarmonicaDown`: migrate down 1 migration
+    * `./gradlew jarmonicaDown -Pstep=N`: migrate down *N* migrations
     * `./gradlew jarmonicaDown -Penv=Develop`: migrate down using the configuration object, `Develop` instead of `Default`
+    * `./gradlew jarmonicaDown -Psql`: show SQL (from 1.1.21)
+    * `./gradlew jarmonicaDown -Psql=review`: only show SQL, doesn't migrate actually (from 1.1.21)
 * `jarmonicaCreate`: create migration file
     * `./gradlew jarmonicaCreate`: create migration file `Migration_XXXXXXXXX`
     * `./gradlew jarmonicaCreate -PmigrationName=Abcdefg`: create migration file `Abcdefg_XXXXXXXX`
