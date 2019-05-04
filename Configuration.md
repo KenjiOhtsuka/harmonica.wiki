@@ -39,3 +39,14 @@ So `refer("users")` creates `users_id` column.
 But some people use plural table names, such as `users` table, `sessions` table and so on, and they prefer the reference column composed of the singular name and "id" such as "user_id".
 To create such column, you must write like `refer("users", columnName = "user_id")` unless configure `tableNamePluralization`.
 If you set the preceding configuration, the column `user_id` is created when you write only `refer("users")`.
+
+## To show SQL
+
+from 1.1.21
+
+When you add `-Psql` to the command, you can show the SQL.
+
+```sh
+./gradlew jarmonicaXxxxx -Psql
+```
+
