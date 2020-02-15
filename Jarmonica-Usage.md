@@ -73,7 +73,7 @@ and migration files must be in `com.example.db.migration`.
 
 This file must includes database configuration as below.
 
-```
+```kotlin
 package db
 
 import com.improve_future.harmonica.core.DbConfig
@@ -111,7 +111,7 @@ In this case, the migration file will be like `M20180624011127704_HolloWorld.kt`
 
 ### Sample Migration
 
-```
+```kotlin
 package db
 
 import com.improve_future.harmonica.core.AbstractMigration
