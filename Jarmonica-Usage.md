@@ -14,7 +14,7 @@ This tool can be retrieved from JCenter. So please add the repository, and depen
 
 Example, using PostgreSQL
 
-```
+```gradle
 buildscript {
     repositories {
         ...
