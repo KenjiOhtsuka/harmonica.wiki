@@ -136,7 +136,7 @@ Migration file must be object declaration inheriting `AbstractMigration`.
 
 [Exposed](https://github.com/JetBrains/Exposed) can be used, too.
 
-```
+```kotlin
 import org.jetbrains.exposed.sql.SchemaUtils.drop
 import org.jetbrains.exposed.sql.SchemaUtils.create
 import org.jetbrains.exposed.sql.Table
