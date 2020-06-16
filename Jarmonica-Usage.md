@@ -31,6 +31,7 @@ apply plugin: 'jarmonica'
 repositories {
     ...
     jcenter()
+    maven { url "https://jitpack.io" }
 }
 dependencies {
     // this section is for IDE helping, such as Intellij IDEA
